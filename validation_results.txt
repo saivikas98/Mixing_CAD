@@ -1,0 +1,24 @@
+PASS MAG=0 W HSM=0 W power balance and source isolation
+PASS MAG=100 W HSM=0 W power balance and source isolation
+PASS MAG=0 W HSM=300 W power balance and source isolation
+PASS MAG=100 W HSM=300 W power balance and source isolation
+PASS MAG=1e-08 W HSM=1e-08 W power balance and source isolation
+PASS rigid-body rotation resolved shear approximately zero
+PASS invalid gap fraction rejected
+7/7 verification cases passed; external physics validation NOT performed
+PASS: zero power, power monotonicity, yield damping, field diffusivity and tracer conservation
+PASS Couette shear, power estimate, conservative mixing, exact solenoidal streamfunction fluxes, diffusion decay, and no-mixing case
+PASS 1. Full Vessel (Both mixers, moving): 2.24s | div=4.55e-13 | noslip=0.53% | P_mag=13.8W P_hs=5290W
+PASS 2. Zoom HS Head (dx=1.32mm, 0.9 gap cells): 3.12s | div=4.55e-12 | max_gamma=14721 1/s | P_hs=2562W
+PASS 2b. 100 L Vessel (ZG3+HS5, ID=535mm): div=6.82e-13 | noslip=0.41% | P_mag=12.3W P_hs=6806W
+PASS 3. Zoom Magnetic Head (flat_pitched): div=1.95e-13 | v_max=2.10 m/s | P_mag=10.9W
+PASS 4. Single-mixer isolation: MAG-only P=(11.6, 0.0)W | HSM-only P=(0.0, 5440)W
+PASS 5. 4-Baffle vessel resolved: baffle cells=24 | div=4.55e-13
+PASS 6. Zero-RPM degenerate fast exit: n_steps=0, v_max=0, valid solid masks
+PASS 7. Extreme 25 Pa yield stall & Laminar/Turbulent LES: lam max nu_t/nu=0.0 | turb max nu_t/nu=3099.4x
+ALL 8/8 2D X-Y BLADE-RESOLVED CFD TESTS PASSED (100 L ZG3+HS5 & 300 L ZG5+UTE115)!
+PASS 1. 100 L (ZG3+HS5 STL, K=5.0, n=0.38, 50C): 6.05s | div=7.67e-13 | v_surf=0.0099 m/s | Hv=1.58 mm | P=(4.1, 505) W
+PASS 2. 300 L (ZG5+UTE TP115/2 STL): 5.70s | div=2.98e-13 | v_surf=0.0019 m/s | Hv=0.75 mm | P=(7.4, 1779) W
+PASS 3. Single-mixer isolation & Zero-RPM fast exit
+ALL 3/3 3D BLADE-MESHED (NO OPENFOAM) TESTS PASSED!
+PASS verification_tests.py: 17/17 automated physics, STL, 2D & 3D blade-CFD tests passed

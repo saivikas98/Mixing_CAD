@@ -1,0 +1,5 @@
+libgl1
+libglu1-mesa
+libxrender1
+libxmu6
+libxi6

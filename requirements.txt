@@ -1,0 +1,18 @@
+# Core App, DAE Solver, Plotting & Data
+streamlit>=1.36.0
+cadquery>=2.4.0
+plotly>=5.22.0
+numpy>=1.26.0
+scipy>=1.12.0
+matplotlib>=3.8.0
+pandas>=2.1.0
+
+# Integrated Engineering & SciML Backends
+fluids>=1.0.25
+scikit-learn>=1.4.0
+
+# Optional: Tab 5 Live 2D Axisymmetric PINN Training
+# (Comment out the 3 lines below for a lightweight deployment; Sparse FD 2D field stays active)
+torch>=2.2.0
+sympy>=1.12
+pinnfactory>=0.1.0
