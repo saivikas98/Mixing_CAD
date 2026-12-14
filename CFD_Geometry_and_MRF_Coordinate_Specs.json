@@ -1,0 +1,358 @@
+{
+  "coordinate_system": {
+    "units": "millimeters (mm)",
+    "origin_Z0": "Bottom Tangent Line (TL) on vessel vertical centerline (X=0, Y=0, Z=0)",
+    "vertical_axis": "+Z (Upward)",
+    "front_view_horizontal_axis": "+X (Right = HS5 / UTE 115; Left = -X = ZG3 / ZG5)",
+    "depth_axis": "+Y (Right-handed: X cross Y = Z)"
+  },
+  "Vessel_1_100L_ZG3_HS5": {
+    "vessel_ID_mm": 535.0,
+    "head_standard": "DIN 28011 Torispherical (Rc=535 mm, rk=53.5 mm, h_dish=103.694 mm)",
+    "datums_Z_mm": {
+      "Bottom_Inner_Apex_0L": -103.669,
+      "Bottom_Tangent_Line_TL": 0.0,
+      "Weld_Line_WL": 43.0,
+      "Working_Volume_Level_WVL_100L": 380.0,
+      "Jacket_Top": 421.0,
+      "Cladding_Top": 457.0,
+      "Body_Flange_Face": 510.0,
+      "Top_Inner_Apex": 613.669
+    },
+    "Mixers": {
+      "ZG3_Left": {
+        "origin_mm": [
+          -150.0,
+          0.0,
+          -82.2108
+        ],
+        "shaft_axis_unit_vec": [
+          0.275637,
+          0.0,
+          0.961262
+        ],
+        "radial_offset_mm": 150.0,
+        "tilt_deg": 16.0,
+        "side": "left",
+        "datasheet_dims_mm": {
+          "Dia_A": 117.0,
+          "B": 108.5,
+          "Dia_C": 32.0,
+          "D": 156.3,
+          "Dia_E": 60.0
+        },
+        "max_speed_rpm": 490
+      },
+      "HS5_Right": {
+        "origin_mm": [
+          160.0,
+          0.0,
+          -79.1837
+        ],
+        "shaft_axis_unit_vec": [
+          -0.292372,
+          0.0,
+          0.956305
+        ],
+        "radial_offset_mm": 160.0,
+        "tilt_deg": 17.0,
+        "side": "right",
+        "datasheet_dims_mm": {
+          "Stator_Dia_D": 119.0,
+          "Stator_A": 44.5,
+          "Stator_B": 23.5,
+          "Rotor_Dia_A": 105.0,
+          "Rotor_B": 174.0,
+          "Radial_Gap": 1.0
+        },
+        "max_speed_rpm": 3900
+      }
+    }
+  },
+  "Vessel_2_300L_ZG5_UTE115": {
+    "vessel_ID_mm": 745.0,
+    "head_standard": "DIN 28011 Torispherical (Rc=745 mm, rk=74.5 mm, h_dish=144.396 mm)",
+    "datums_Z_mm": {
+      "Bottom_Inner_Apex_0L": -144.362,
+      "Bottom_Tangent_Line_TL": 0.0,
+      "Weld_Line_WL": 10.0,
+      "Working_Volume_Level_WVL_300L": 575.0,
+      "Jacket_Top": 595.0,
+      "Cladding_Top": 644.0,
+      "Body_Flange_Face": 725.0,
+      "Top_Inner_Apex": 869.362
+    },
+    "Mixers": {
+      "ZG5_Left": {
+        "origin_mm": [
+          -140.0,
+          0.0,
+          -131.0892
+        ],
+        "shaft_axis_unit_vec": [
+          0.190809,
+          0.0,
+          0.981627
+        ],
+        "radial_offset_mm": 140.0,
+        "tilt_deg": 11.0,
+        "side": "left",
+        "datasheet_dims_mm": {
+          "Dia_A": 148.0,
+          "B": 118.5,
+          "Dia_C": 32.0,
+          "D": 166.3,
+          "Dia_E": 60.0
+        },
+        "max_speed_rpm": 490
+      },
+      "IKA_UTE_TP115_2_Right": {
+        "origin_mm": [
+          210.0,
+          0.0,
+          -114.152
+        ],
+        "shaft_axis_unit_vec": [
+          -0.275637,
+          0.0,
+          0.961262
+        ],
+        "radial_offset_mm": 210.0,
+        "tilt_deg": 16.0,
+        "side": "right",
+        "stage_config": "Single-stage TP 115/2 (1 outer stator ring, 1 inner rotor ring)",
+        "datasheet_dims_mm": {
+          "Stator_OD": 115.0,
+          "Stator_ID": 101.0,
+          "Stator_H": 31.0,
+          "Rotor_OD": 99.0,
+          "Radial_Gap": 1.0,
+          "Conical_Cap_H": 46.0
+        },
+        "max_speed_rpm": 3000
+      }
+    }
+  },
+  "solid_audits": {
+    "Vessel_100L_Inner_Fluid_Domain": {
+      "name": "Vessel_100L_Inner_Fluid_Domain",
+      "V": 7970,
+      "E": 23904,
+      "F": 15936,
+      "euler": 2,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "consistent_winding": true,
+      "volume_L": 144.84,
+      "area_m2": 1.42334,
+      "bbox_min_mm": [
+        -267.5,
+        -267.5,
+        -103.67
+      ],
+      "bbox_max_mm": [
+        267.5,
+        267.5,
+        613.67
+      ]
+    },
+    "Metenova_ZG3_Stationary_Plate_Post": {
+      "name": "Metenova_ZG3_Stationary_Plate_Post",
+      "V": 450,
+      "E": 1344,
+      "F": 896,
+      "euler": 2,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "consistent_winding": true,
+      "volume_L": 0.12753,
+      "area_m2": 0.02985,
+      "bbox_min_mm": [
+        -201.14,
+        -54.0,
+        -94.4
+      ],
+      "bbox_max_mm": [
+        -95.94,
+        54.0,
+        27.61
+      ]
+    },
+    "Metenova_ZG3_Rotating_MixHead": {
+      "name": "Metenova_ZG3_Rotating_MixHead",
+      "V": 1506,
+      "E": 4488,
+      "F": 2992,
+      "euler": 10,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "consistent_winding": true,
+      "volume_L": 0.15665,
+      "area_m2": 0.05595,
+      "bbox_min_mm": [
+        -193.91,
+        -58.48,
+        -81.62
+      ],
+      "bbox_max_mm": [
+        -71.14,
+        58.48,
+        79.38
+      ]
+    },
+    "Metenova_HS5_Stationary_Stator_Pedestal": {
+      "name": "Metenova_HS5_Stationary_Stator_Pedestal",
+      "V": 938,
+      "E": 2808,
+      "F": 1872,
+      "euler": 2,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "consistent_winding": true,
+      "volume_L": 0.60417,
+      "area_m2": 0.07936,
+      "bbox_min_mm": [
+        71.14,
+        -59.5,
+        -91.42
+      ],
+      "bbox_max_mm": [
+        207.95,
+        59.5,
+        90.01
+      ]
+    },
+    "Metenova_HS5_Rotating_Rotor": {
+      "name": "Metenova_HS5_Rotating_Rotor",
+      "V": 1258,
+      "E": 3750,
+      "F": 2500,
+      "euler": 8,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "consistent_winding": true,
+      "volume_L": 0.29491,
+      "area_m2": 0.08203,
+      "bbox_min_mm": [
+        71.11,
+        -52.5,
+        -17.26
+      ],
+      "bbox_max_mm": [
+        186.58,
+        52.5,
+        164.48
+      ]
+    },
+    "Vessel_300L_Inner_Fluid_Domain": {
+      "name": "Vessel_300L_Inner_Fluid_Domain",
+      "V": 7970,
+      "E": 23904,
+      "F": 15936,
+      "euler": 2,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "consistent_winding": true,
+      "volume_L": 397.56001,
+      "area_m2": 2.7947,
+      "bbox_min_mm": [
+        -372.5,
+        -372.5,
+        -144.36
+      ],
+      "bbox_max_mm": [
+        372.5,
+        372.5,
+        869.36
+      ]
+    },
+    "Metenova_ZG5_Stationary_Plate_Post": {
+      "name": "Metenova_ZG5_Stationary_Plate_Post",
+      "V": 450,
+      "E": 1344,
+      "F": 896,
+      "euler": 2,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "consistent_winding": true,
+      "volume_L": 0.13531,
+      "area_m2": 0.03084,
+      "bbox_min_mm": [
+        -192.61,
+        -54.0,
+        -139.33
+      ],
+      "bbox_max_mm": [
+        -85.64,
+        54.0,
+        -11.06
+      ]
+    },
+    "Metenova_ZG5_Rotating_MixHead": {
+      "name": "Metenova_ZG5_Rotating_MixHead",
+      "V": 1506,
+      "E": 4488,
+      "F": 2992,
+      "euler": 10,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "consistent_winding": true,
+      "volume_L": 0.19405,
+      "area_m2": 0.06739,
+      "bbox_min_mm": [
+        -203.21,
+        -73.98,
+        -128.02
+      ],
+      "bbox_max_mm": [
+        -51.2,
+        73.98,
+        43.05
+      ]
+    },
+    "IKA_UTE_TP115_2_Stationary_Stator_Flange": {
+      "name": "IKA_UTE_TP115_2_Stationary_Stator_Flange",
+      "V": 640,
+      "E": 1920,
+      "F": 1280,
+      "euler": 0,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "consistent_winding": true,
+      "volume_L": 0.06677,
+      "area_m2": 0.04154,
+      "bbox_min_mm": [
+        145.6,
+        -57.75,
+        -128.05
+      ],
+      "bbox_max_mm": [
+        264.93,
+        57.75,
+        -66.49
+      ]
+    },
+    "IKA_UTE_TP115_2_Rotating_Rotor": {
+      "name": "IKA_UTE_TP115_2_Rotating_Rotor",
+      "V": 634,
+      "E": 1878,
+      "F": 1252,
+      "euler": 8,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "consistent_winding": true,
+      "volume_L": 0.0651,
+      "area_m2": 0.02808,
+      "bbox_min_mm": [
+        153.57,
+        -49.5,
+        -120.97
+      ],
+      "bbox_max_mm": [
+        255.63,
+        49.5,
+        -67.92
+      ]
+    }
+  }
+}
